@@ -65,7 +65,8 @@ const tokenConfig = {
   providers: [
     { provide: API_CONFIG, useValue: config },
     UsersSeed,
-    // Maps DomainValidationError / DomainForbiddenError to 400 / 403.
+    // Maps DomainValidationError / DomainForbiddenError / DomainNotFoundError /
+    // DomainVersionConflictError to 400 / 403 / 404 / 409.
     { provide: APP_FILTER, useClass: AppExceptionFilter },
   ],
 })
